@@ -348,6 +348,28 @@
     },
     {
       "group": "虹コン",
+      "date": "2026-12-05",
+      "start": "2026-12-05",
+      "title": "[虹コン] 月曜日の栗原舞優",
+      "venue": "秋葉原ディアステージ",
+      "time": "2026年12月21日(月)",
+      "url": "https://2zicon.tokyo/information/mon_kurihara/",
+      "allDay": true,
+      "added_at": "2026-12-05T11:37:30.555321"
+    },
+    {
+      "group": "虹コン",
+      "date": "2026-12-05",
+      "start": "2026-12-05",
+      "title": "[虹コン] 火曜日の石浜芽衣",
+      "venue": "秋葉原ディアステージ",
+      "time": "2026年12月22日(火)",
+      "url": "https://2zicon.tokyo/information/tue_ishihama-2/",
+      "allDay": true,
+      "added_at": "2026-12-05T11:37:30.555321"
+    },
+    {
+      "group": "虹コン",
       "date": "2026-09-20",
       "start": "2026-09-20",
       "title": "[虹コン] 12/24(木)「Idol Xmas Fes 2026」",

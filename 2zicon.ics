@@ -109,6 +109,20 @@ LOCATION:ベルサール芝公園　Room4・5東京都港区芝二丁目7番17�
 DESCRIPTION:会場: ベルサール芝公園　Room4・5東京都港区芝二丁目7番17号　住友芝公園ビル　5F・6F※入場無料\n時間: 当日分追加販売時間：19:30~19:45\n詳細URL: https://2zicon.tokyo/information/kobetsu_1220/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[虹コン] 月曜日の栗原舞優
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+LOCATION:秋葉原ディアステージ
+DESCRIPTION:会場: 秋葉原ディアステージ\n時間: 2026年12月21日(月)\n詳細URL: https://2zicon.tokyo/information/mon_kurihara/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[虹コン] 火曜日の石浜芽衣
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+LOCATION:秋葉原ディアステージ
+DESCRIPTION:会場: 秋葉原ディアステージ\n時間: 2026年12月22日(火)\n詳細URL: https://2zicon.tokyo/information/tue_ishihama-2/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[虹コン] 12/24(木)「Idol Xmas Fes 2026」
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
