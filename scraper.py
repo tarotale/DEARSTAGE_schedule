@@ -568,10 +568,10 @@ def main():
 
     # 1. 友達配布用：ChumToto用 と 虹コン用の .ics ファイルをそれぞれ別々に出力
     export_to_ics(unique_events, ["[ChumToto]"], "chumtoto.ics")
-    export_to_ics(unique_events, [], "2zicon.ics")
+    export_to_ics(unique_events, ["[虹コン]"], "2zicon.ics")
 
     # 2. Googleカレンダー同期：ChumToto のみ同期（通知オフ設定適用済）
-    sync_selected_evental(unique_events)
+    sync_selected_events_to_gcal(unique_events)
 
 
 if __name__ == "__main__":
