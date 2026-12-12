@@ -53,6 +53,20 @@ LOCATION:浅草花劇場
 DESCRIPTION:会場: 浅草花劇場\n時間: 開場18:15 / 開演19:00\n詳細URL: https://chumtoto.jp/event/2497/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[ChumToto] 【ライブ開催】詩之宮かこ生誕ライブ『かこちゃんは全てを許します♡ 甘さLv.20 ~ ほろ苦ロマンス ~』＠SPACE ODD
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+LOCATION:SPACE ODD
+DESCRIPTION:会場: SPACE ODD\n時間: 開場 18:15／開演 19:00\n詳細URL: https://chumtoto.jp/event/2623/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ChumToto] 【ライブ開催】宮原梓生誕ライブ ＠SPACE ODD
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+LOCATION:SPACE ODD
+DESCRIPTION:会場: SPACE ODD\n時間: 開場 18:15／開演 19:00\n詳細URL: https://chumtoto.jp/event/2626/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[ChumToto] 【ライブ開催】ChumToto 2nd Anniversary Live 「DOODLË」@品川ステラボール
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
