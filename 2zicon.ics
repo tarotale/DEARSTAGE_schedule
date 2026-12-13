@@ -4,151 +4,11 @@ PRODID:-//Idol Schedule Scraper//JP
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-SUMMARY:[虹コン] 渋谷クロスFM『虹コンのコレってラジオだったよね？』（石浜・尾林・青山）
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-LOCATION:詳細を確認
-DESCRIPTION:会場: 詳細を確認\n詳細URL: https://2zicon.tokyo/information/%e6%b8%8b%e8%b0%b7%e3%82%af%e3%83%ad%e3%82%b9fm%e3%80%8e%e8%99%b9%e3%82%b3%e3%83%b3%e3%81%ae%e3%82%b3%e3%83%ac%e3%81%a3%e3%81%a6%e3%83%a9%e3%82%b8%e3%82%aa%e3%81%a0%e3%81%a3%e3%81%9f%e3%82%88%e3%81%ad/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] XR Kaigi 2026
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-LOCATION:東京ポートシティ竹芝ポートホール1F東京都立産業貿易センター浜松町館 展示室3F,4F※キヤノンセッション「180°VR生配信でつくる、新しい推し活体験」は4F第3会議室となります。
-DESCRIPTION:会場: 東京ポートシティ竹芝ポートホール1F東京都立産業貿易センター浜松町館 展示室3F,4F※キヤノンセッション「180°VR生配信でつくる、新しい推し活体験」は4F第3会議室となります。\n時間: 12/2 (水)1000 開場 / 1100 開始※キヤノンセッション「180°VR生配信でつくる、新しい推し活体験」は1300〜1345となります。\n詳細URL: https://2zicon.tokyo/information/xr-kaigi-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] LIVE配信「キミと虹コン【245mm】」（石浜・尾林）
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-LOCATION:詳細を確認
-DESCRIPTION:会場: 詳細を確認\n詳細URL: https://2zicon.tokyo/information/245mm_1202/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 12/6(日)虹のコンキスタドールフリーライブ in 汐留シオサイト開催
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-LOCATION:汐留シオサイト地下歩道
-DESCRIPTION:会場: 汐留シオサイト地下歩道\n時間: 2026年12月6日(日) 1500〜\n詳細URL: https://2zicon.tokyo/information/261206shiodome/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 【発売】石浜芽衣2nd写真集
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-LOCATION:詳細を確認
-DESCRIPTION:会場: 詳細を確認\n詳細URL: https://2zicon.tokyo/information/hmmi_2ndsyashinsyu/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] まとフェス2026
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-LOCATION:浅草花劇場https//www.hanayashiki-kagekijo.com/access/
-DESCRIPTION:会場: 浅草花劇場https//www.hanayashiki-kagekijo.com/access/\n時間: 12/8(火)1745 開場 / 1830 開演\n詳細URL: https://2zicon.tokyo/information/matobabd_2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 虹のコンキスタドール ONE-MAN LIVE
-DTSTART;VALUE=DATE:20260714
-DTEND;VALUE=DATE:20260715
-LOCATION:Zepp DiverCity(TOKYO)
-DESCRIPTION:会場: Zepp DiverCity(TOKYO)\n時間: 2026/12/10(木)OPEN 1800 / START 1900\n詳細URL: https://2zicon.tokyo/information/261210_zepp/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 石浜芽衣2nd写真集「夢いっぱい」発売記念イベント＠SHIBUYA TSUTAYA
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-LOCATION:ジュンク堂書店池袋本店
-DESCRIPTION:会場: ジュンク堂書店池袋本店\n詳細URL: https://2zicon.tokyo/information/yumeippai_event/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 11/13(日)虹のコンキスタドールフリーライブ in タワーレコード錦糸町パルコ店開催
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-LOCATION:タワーレコード錦糸町パルコ店
-DESCRIPTION:会場: タワーレコード錦糸町パルコ店\n時間: 2026年12月13日(日) 1800〜\n詳細URL: https://2zicon.tokyo/information/261113kinshicho/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 川端優生誕イベント「19才も#ゆうが優勝 〜ラストティーンはなまこど卒業♡〜」
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-LOCATION:WALL&WALL〒107-0062東京都港区南青山３丁目１８−１９ フェスタ表参道ビルB1http//wallwall.tokyo/access/
-DESCRIPTION:会場: WALL&WALL〒107-0062東京都港区南青山３丁目１８−１９ フェスタ表参道ビルB1http//wallwall.tokyo/access/\n時間: 2026/12/16(水)1830開場 / 1900開演\n詳細URL: https://2zicon.tokyo/information/kawabatabd_2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] LIVE配信「キミと虹コン【245mm】」（一宮・都月）
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-LOCATION:詳細を確認
-DESCRIPTION:会場: 詳細を確認\n詳細URL: https://2zicon.tokyo/information/245mm_1216/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] FUN-FARE！ Vol.3
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-LOCATION:時藝劇場
-DESCRIPTION:会場: 時藝劇場\n時間: 12/19(土)OPEN 1100 START 1130\n詳細URL: https://2zicon.tokyo/information/fun-farevol-3/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] KANA-KANA 2026生誕祭～星降日和、今夜は私に～in Tokyo
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-LOCATION:恵比寿CreAto〒150-0011東京都渋谷区東３丁目１４−１９ オークヒルズhttps//creato.bz/mobile/access.html
-DESCRIPTION:会場: 恵比寿CreAto〒150-0011東京都渋谷区東３丁目１４−１９ オークヒルズhttps//creato.bz/mobile/access.html\n時間: 2026年12月19日（土）開場1700/開演1730\n詳細URL: https://2zicon.tokyo/information/kanakana-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 石浜芽衣2nd写真集「夢いっぱい」発売記念イベント＠ジュンク堂書店池袋本店
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-LOCATION:ジュンク堂書店池袋本店
-DESCRIPTION:会場: ジュンク堂書店池袋本店\n詳細URL: https://2zicon.tokyo/information/yumeippai_event2/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 12/20(土)虹のコンキスタドール個別撮影会＆個別握手会
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-LOCATION:ベルサール芝公園　Room4・5東京都港区芝二丁目7番17号　住友芝公園ビル　5F・6F※入場無料
-DESCRIPTION:会場: ベルサール芝公園　Room4・5東京都港区芝二丁目7番17号　住友芝公園ビル　5F・6F※入場無料\n時間: 当日分追加販売時間：19:30~19:45\n詳細URL: https://2zicon.tokyo/information/kobetsu_1220/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 月曜日の栗原舞優
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-LOCATION:秋葉原ディアステージ
-DESCRIPTION:会場: 秋葉原ディアステージ\n時間: 2026年12月21日(月)\n詳細URL: https://2zicon.tokyo/information/mon_kurihara/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 火曜日の石浜芽衣
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-LOCATION:秋葉原ディアステージ
-DESCRIPTION:会場: 秋葉原ディアステージ\n時間: 2026年12月22日(火)\n詳細URL: https://2zicon.tokyo/information/tue_ishihama-2/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 12/24(木)「Idol Xmas Fes 2026」
-DTSTART;VALUE=DATE:20260920
-DTEND;VALUE=DATE:20260921
-LOCATION:横浜アリーナ
-DESCRIPTION:会場: 横浜アリーナ\n時間: 2026/12/24(木)開場1330 / 開演1500\n詳細URL: https://2zicon.tokyo/information/xmas-2026-12-24/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 山手線ほぼ一周ツアーおかわり編 「Staytune On The Rainbow!!!」
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-LOCATION:アニメイトシアター〒170-0013東京都豊島区東池袋１丁目２０−７ B2Fhttps//www.animate.co.jp/shop/ikebukuro/access/
-DESCRIPTION:会場: アニメイトシアター〒170-0013東京都豊島区東池袋１丁目２０−７ B2Fhttps//www.animate.co.jp/shop/ikebukuro/access/\n時間: 2026/12/27(日)1130 開場 / 1200 開演\n詳細URL: https://2zicon.tokyo/information/staytune-on-the-rainbow/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 虹コンおねがいリクエスト2026♡年末SP
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-LOCATION:アニメイトシアター
-DESCRIPTION:会場: アニメイトシアター\n詳細URL: https://2zicon.tokyo/information/request2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] SPARK 2026 年末SPECIAL
+SUMMARY:[虹コン] 1/9(土)「ニューイヤーだよ！六本木アイドルフェスティバル」出演決定！
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
-LOCATION:Kanadevia Hall
-DESCRIPTION:会場: Kanadevia Hall\n時間: 2026/12/28 (月)\n詳細URL: https://2zicon.tokyo/information/1228_spark/
+LOCATION:EXシアター六本木
+DESCRIPTION:会場: EXシアター六本木\n時間: 2027年1月9日（土）　開場1100　開演1145 （終演予定2130頃）\n詳細URL: https://2zicon.tokyo/information/newyearrif2027/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[虹コン] MEKU スペシャルイベント「結び」in GRANDMIRAGE evoL
@@ -165,11 +25,25 @@ LOCATION:今治市営スポーツパーク愛媛県今治市高橋ふれあい�
 DESCRIPTION:会場: 今治市営スポーツパーク愛媛県今治市高橋ふれあいの丘１−２\n時間: 2027年1月16日（土）〜　1月17日（日）\n詳細URL: https://2zicon.tokyo/information/3rd_molkky_asia_tournament/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[虹コン] 1月19日(火)GiRLS POWER LiVE 出演
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+LOCATION:Zepp DiverCity（TOKYO）〒135-0064　東京都江東区青海 1-1-10 ダイバーシティ東京プラザ
+DESCRIPTION:会場: Zepp DiverCity（TOKYO）〒135-0064　東京都江東区青海 1-1-10 ダイバーシティ東京プラザ\n時間: 2027年1月19日（火）開場1500／開演1600\n詳細URL: https://2zicon.tokyo/information/girlspower0119/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[虹コン] BABY\,THE STARS SHINE BRIGHT ALICE and the PIRATES BRAND-NEW COLLECTION in TOKYO
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 LOCATION:渋谷ヒカリエ ホールA
 DESCRIPTION:会場: 渋谷ヒカリエ ホールA\n時間: 2026年2月7日(日)\n詳細URL: https://2zicon.tokyo/information/baby_the_stars_2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[虹コン] BERRY IDOL FESTIVAL 2027
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+LOCATION:ライトキューブ宇都宮 中ホール
+DESCRIPTION:会場: ライトキューブ宇都宮 中ホール\n時間: 2027年3月27日(土)・28日(日)※虹のコンキスタドールの出演は28日(日)となります。\n詳細URL: https://2zicon.tokyo/information/berry-idol-festival/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[虹コン] リトルアーモリー THE STAGE ―火花は、雨空に咲く―
