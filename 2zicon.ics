@@ -11,6 +11,13 @@ LOCATION:EXシアター六本木
 DESCRIPTION:会場: EXシアター六本木\n時間: 2027年1月9日（土）　開場1100　開演1145 （終演予定2130頃）\n詳細URL: https://2zicon.tokyo/information/newyearrif2027/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[虹コン] 火曜日の15期生
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+LOCATION:秋葉原ディアステージ
+DESCRIPTION:会場: 秋葉原ディアステージ\n時間: 2027年1月12日(火)\n詳細URL: https://2zicon.tokyo/information/tue-15ki-2/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[虹コン] MEKU スペシャルイベント「結び」in GRANDMIRAGE evoL
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
@@ -30,6 +37,13 @@ DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 LOCATION:Zepp DiverCity（TOKYO）〒135-0064　東京都江東区青海 1-1-10 ダイバーシティ東京プラザ
 DESCRIPTION:会場: Zepp DiverCity（TOKYO）〒135-0064　東京都江東区青海 1-1-10 ダイバーシティ東京プラザ\n時間: 2027年1月19日（火）開場1500／開演1600\n詳細URL: https://2zicon.tokyo/information/girlspower0119/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[虹コン] 水曜日の隈本茉莉奈
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+LOCATION:秋葉原ディアステージ
+DESCRIPTION:会場: 秋葉原ディアステージ\n時間: 2027年1月20日(水)\n詳細URL: https://2zicon.tokyo/information/wed-marina/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[虹コン] BABY\,THE STARS SHINE BRIGHT ALICE and the PIRATES BRAND-NEW COLLECTION in TOKYO

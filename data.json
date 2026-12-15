@@ -14,6 +14,17 @@
     },
     {
       "group": "虹コン",
+      "date": "2026-12-15",
+      "start": "2026-12-15",
+      "title": "[虹コン] 火曜日の15期生",
+      "venue": "秋葉原ディアステージ",
+      "time": "2027年1月12日(火)",
+      "url": "https://2zicon.tokyo/information/tue-15ki-2/",
+      "allDay": true,
+      "added_at": "2026-12-15T15:28:30.329917"
+    },
+    {
+      "group": "虹コン",
       "date": "2026-11-29",
       "start": "2026-11-29",
       "title": "[虹コン] MEKU スペシャルイベント「結び」in GRANDMIRAGE evoL",
@@ -44,6 +55,17 @@
       "url": "https://2zicon.tokyo/information/girlspower0119/",
       "allDay": true,
       "added_at": "2026-12-13T09:11:57.037523"
+    },
+    {
+      "group": "虹コン",
+      "date": "2026-12-15",
+      "start": "2026-12-15",
+      "title": "[虹コン] 水曜日の隈本茉莉奈",
+      "venue": "秋葉原ディアステージ",
+      "time": "2027年1月20日(水)",
+      "url": "https://2zicon.tokyo/information/wed-marina/",
+      "allDay": true,
+      "added_at": "2026-12-15T15:28:30.329917"
     },
     {
       "group": "虹コン",
@@ -233,6 +255,15 @@
     },
     {
       "title": "[さよステ] ライブ予定",
+      "start": "2027-01-19",
+      "url": "https://sayostay.dspm.jp/schedules/135077?r=trucc0",
+      "venue": "詳細を確認",
+      "time": "2027/01/19(Tue)",
+      "allDay": true,
+      "added_at": "2026-12-15T15:28:30.329917"
+    },
+    {
+      "title": "[さよステ] ライブ予定",
       "start": "2027-01-31",
       "url": "https://sayostay.dspm.jp/schedules/132870?r=tsgkc0",
       "venue": "詳細を確認",
@@ -248,6 +279,15 @@
       "time": "OPEN 16:00 / START 17:30",
       "allDay": true,
       "added_at": "2026-12-10T09:20:02.677931"
+    },
+    {
+      "title": "[さよステ] ライブ予定",
+      "start": "2027-02-14",
+      "url": "https://sayostay.dspm.jp/schedules/135078?r=tt6ho0",
+      "venue": "詳細を確認",
+      "time": "2027/02/14(Sun)",
+      "allDay": true,
+      "added_at": "2026-12-15T15:28:30.329917"
     },
     {
       "title": "[さよステ] さよならステイチューン東名阪ツアー 「TUNE UP♡TRAVEL」初日東京公演",
@@ -378,9 +418,9 @@
     {
       "title": "[meme] 12/26(土)こぐまカリー主催「大忘年会Mash UP！わが街編」出演決定！",
       "start": "2026-12-26",
-      "url": "https://www.memetokyo.com/contents/1124855",
-      "venue": "心斎橋SUNHALL",
-      "time": "",
+      "url": "https://www.memetokyo.com/contents/1136391",
+      "venue": "販売場所：もりのみやキューズモールBASE 1F BASEパーク特設販売ブース",
+      "time": "販売開始時間：イベント当日 10:00〜",
       "allDay": true,
       "added_at": "2026-12-10T09:20:02.677931"
     },
@@ -410,6 +450,15 @@
       "time": "",
       "allDay": true,
       "added_at": "2026-12-10T09:20:02.677931"
+    },
+    {
+      "title": "[meme] 2027/1/14(木)「AMASAKU アニメ語り部 第5回 ~コメディアニメはいいぞ~」MEWゲスト出演決定！",
+      "start": "2027-01-14",
+      "url": "https://www.memetokyo.com/contents/1138052",
+      "venue": "■会場",
+      "time": "",
+      "allDay": true,
+      "added_at": "2026-12-15T15:28:30.329917"
     },
     {
       "title": "[meme] 2027/2/27(土)「MIX TOKYO DJ PARTY \"NEO”」出演決定！",
