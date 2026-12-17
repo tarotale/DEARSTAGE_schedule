@@ -3,6 +3,83 @@
   "events": [
     {
       "group": "虹コン",
+      "date": "2026-10-30",
+      "start": "2026-10-30",
+      "title": "[虹コン] 1/9(土)「ニューイヤーだよ！六本木アイドルフェスティバル」出演決定！",
+      "venue": "EXシアター六本木",
+      "time": "2027年1月9日（土）　開場1100　開演1145 （終演予定2130頃）",
+      "url": "https://2zicon.tokyo/information/newyearrif2027/",
+      "allDay": true,
+      "added_at": "2026-12-17T09:28:16.160648"
+    },
+    {
+      "group": "虹コン",
+      "date": "2026-12-15",
+      "start": "2026-12-15",
+      "title": "[虹コン] 火曜日の15期生",
+      "venue": "秋葉原ディアステージ",
+      "time": "2027年1月12日(火)",
+      "url": "https://2zicon.tokyo/information/tue-15ki-2/",
+      "allDay": true,
+      "added_at": "2026-12-17T09:28:16.160648"
+    },
+    {
+      "group": "虹コン",
+      "date": "2026-11-29",
+      "start": "2026-11-29",
+      "title": "[虹コン] MEKU スペシャルイベント「結び」in GRANDMIRAGE evoL",
+      "venue": "GRANDMIRAGE evoL〒810-0021福岡県福岡市中央区今泉1丁目17-16 プロスペリタ今泉Ⅳ 3・4階https//maps.app.goo.gl/4fkFH95XViAQBKw87",
+      "time": "2027/1/15（金）開場1830／開演1900",
+      "url": "https://2zicon.tokyo/information/meku_musubi/",
+      "allDay": true,
+      "added_at": "2026-12-17T09:28:16.160648"
+    },
+    {
+      "group": "虹コン",
+      "date": "2026-11-25",
+      "start": "2026-11-25",
+      "title": "[虹コン] 第3回モルックアジア大会in愛媛今治 虹のコンスタドール大会アンバサダー就任決定＆出演決定",
+      "venue": "今治市営スポーツパーク愛媛県今治市高橋ふれあいの丘１−２",
+      "time": "2027年1月16日（土）〜　1月17日（日）",
+      "url": "https://2zicon.tokyo/information/3rd_molkky_asia_tournament/",
+      "allDay": true,
+      "added_at": "2026-12-17T09:28:16.160648"
+    },
+    {
+      "group": "虹コン",
+      "date": "2026-12-11",
+      "start": "2026-12-11",
+      "title": "[虹コン] 1月19日(火)GiRLS POWER LiVE 出演",
+      "venue": "Zepp DiverCity（TOKYO）〒135-0064　東京都江東区青海 1-1-10 ダイバーシティ東京プラザ",
+      "time": "2027年1月19日（火）開場1500／開演1600",
+      "url": "https://2zicon.tokyo/information/girlspower0119/",
+      "allDay": true,
+      "added_at": "2026-12-17T09:28:16.160648"
+    },
+    {
+      "group": "虹コン",
+      "date": "2026-12-15",
+      "start": "2026-12-15",
+      "title": "[虹コン] 水曜日の隈本茉莉奈",
+      "venue": "秋葉原ディアステージ",
+      "time": "2027年1月20日(水)",
+      "url": "https://2zicon.tokyo/information/wed-marina/",
+      "allDay": true,
+      "added_at": "2026-12-17T09:28:16.160648"
+    },
+    {
+      "group": "虹コン",
+      "date": "2026-11-20",
+      "start": "2026-11-20",
+      "title": "[虹コン] BABY,THE STARS SHINE BRIGHT ALICE and the PIRATES BRAND-NEW COLLECTION in TOKYO",
+      "venue": "渋谷ヒカリエ ホールA",
+      "time": "2026年2月7日(日)",
+      "url": "https://2zicon.tokyo/information/baby_the_stars_2027/",
+      "allDay": true,
+      "added_at": "2026-12-17T09:28:16.160648"
+    },
+    {
+      "group": "虹コン",
       "date": "2026-11-05",
       "start": "2026-11-05",
       "title": "[虹コン] BERRY IDOL FESTIVAL 2027",
