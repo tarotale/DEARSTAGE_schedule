@@ -193,6 +193,13 @@ LOCATION:秋葉原ディアステージ
 DESCRIPTION:会場: 秋葉原ディアステージ\n時間: 2027年1月20日(水)\n詳細URL: https://2zicon.tokyo/information/wed-marina/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[虹コン] 絶対アイドル宣言〜10年目もまゆに恋できるよね？〜
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+LOCATION:代官山UNIT〒150-0021東京都渋谷区恵比寿西１丁目３４−１７ ZaHOUSEhttps//www.unit-tokyo.com/access/
+DESCRIPTION:会場: 代官山UNIT〒150-0021東京都渋谷区恵比寿西１丁目３４−１７ ZaHOUSEhttps//www.unit-tokyo.com/access/\n時間: 2027/2/4(木)1730開場 / 1815開演\n詳細URL: https://2zicon.tokyo/information/mayu10th/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[虹コン] BABY\,THE STARS SHINE BRIGHT ALICE and the PIRATES BRAND-NEW COLLECTION in TOKYO
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121

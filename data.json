@@ -87,6 +87,18 @@
     },
     {
       "group": "ChumToto",
+      "date": "2027-01-08",
+      "start": "2027-01-08",
+      "title": "[ChumToto] 【イベント開催】ChumToto FC限定イベント「新春☆ちゃむ詣2027」@秋葉原ディアステージ",
+      "clean_title": "【イベント開催】ChumToto FC限定イベント「新春☆ちゃむ詣2027」@秋葉原ディアステージ",
+      "venue": "秋葉原ディアステージ (〒101-0021 東京都千代田区外神田3-10-9 DEMPAビル)",
+      "time": "＜1部＞OPEN 17:00 ＜2部＞OPEN 19:45",
+      "url": "https://chumtoto.jp/event/2641/",
+      "allDay": true,
+      "added_at": "2026-12-21T22:31:22.647739"
+    },
+    {
+      "group": "ChumToto",
       "date": "2027-03-02",
       "start": "2027-03-02",
       "title": "[ChumToto] 【ライブ開催】詩之宮かこ生誕『かこちゃんは全てを許します♡ 甘さLv.20 ~ ほろ苦ロマンス ~』＠SPACE ODD",
@@ -504,6 +516,17 @@
     },
     {
       "group": "虹コン",
+      "date": "2026-12-21",
+      "start": "2026-12-21",
+      "title": "[虹コン] 絶対アイドル宣言〜10年目もまゆに恋できるよね？〜",
+      "venue": "代官山UNIT〒150-0021東京都渋谷区恵比寿西１丁目３４−１７ ZaHOUSEhttps//www.unit-tokyo.com/access/",
+      "time": "2027/2/4(木)1730開場 / 1815開演",
+      "url": "https://2zicon.tokyo/information/mayu10th/",
+      "allDay": true,
+      "added_at": "2026-12-21T22:31:22.647739"
+    },
+    {
+      "group": "虹コン",
       "date": "2026-11-20",
       "start": "2026-11-20",
       "title": "[虹コン] BABY,THE STARS SHINE BRIGHT ALICE and the PIRATES BRAND-NEW COLLECTION in TOKYO",
@@ -849,6 +872,15 @@
       "time": "",
       "allDay": true,
       "added_at": "2026-12-11T07:34:44.619811"
+    },
+    {
+      "title": "[meme] 12/25(金)「ねこねこ☆ねっとわーく 新衣装チェキ オンラインサイン会」開催決定！",
+      "start": "2026-12-25",
+      "url": "https://www.memetokyo.com/contents/1140420",
+      "venue": "詳細を確認",
+      "time": "",
+      "allDay": true,
+      "added_at": "2026-12-21T22:31:22.647739"
     },
     {
       "title": "[meme] 12/26(土)こぐまカリー主催「大忘年会Mash UP！わが街編」出演決定！",
