@@ -87,6 +87,30 @@
     },
     {
       "group": "ChumToto",
+      "date": "2027-03-02",
+      "start": "2027-03-02",
+      "title": "[ChumToto] 【ライブ開催】詩之宮かこ生誕『かこちゃんは全てを許します♡ 甘さLv.20 ~ ほろ苦ロマンス ~』＠SPACE ODD",
+      "clean_title": "【ライブ開催】詩之宮かこ生誕『かこちゃんは全てを許します♡ 甘さLv.20 ~ ほろ苦ロマンス ~』＠SPACE ODD",
+      "venue": "SPACE ODD",
+      "time": "開場 18:15／開演 19:00",
+      "url": "https://chumtoto.jp/event/2623/",
+      "allDay": true,
+      "added_at": "2026-12-21T10:13:32.585377"
+    },
+    {
+      "group": "ChumToto",
+      "date": "2027-03-23",
+      "start": "2027-03-23",
+      "title": "[ChumToto] 【ライブ開催】宮原梓生誕ライブ ＠SPACE ODD",
+      "clean_title": "【ライブ開催】宮原梓生誕ライブ ＠SPACE ODD",
+      "venue": "SPACE ODD",
+      "time": "開場 18:15／開演 19:00",
+      "url": "https://chumtoto.jp/event/2626/",
+      "allDay": true,
+      "added_at": "2026-12-21T10:13:32.585377"
+    },
+    {
+      "group": "ChumToto",
       "date": "2027-04-18",
       "start": "2027-04-18",
       "title": "[ChumToto] 【ライブ開催】ChumToto 2nd Anniversary Live 「DOODLË」@品川ステラボール",
