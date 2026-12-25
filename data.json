@@ -469,7 +469,7 @@
       "title": "[虹コン] RADIO BERRY FM栃木「Berry Idol♡Station」（栗原）",
       "venue": "詳細を確認",
       "time": "",
-      "url": "https://2zicon.tokyo/information/rb270128/",
+      "url": "https://2zicon.tokyo/information/rb270121/",
       "allDay": true,
       "added_at": "2026-12-22T10:00:08.327144"
     },
@@ -508,10 +508,21 @@
     },
     {
       "group": "虹コン",
+      "date": "2026-12-22",
+      "start": "2026-12-22",
+      "title": "[虹コン] 渋谷クロスFM『虹コンのコレってラジオだったよね？』（石浜・尾林・青山　ゲスト的場、一宮、川端）",
+      "venue": "詳細を確認",
+      "time": "",
+      "url": "https://2zicon.tokyo/information/crossfm_koreraji-6/",
+      "allDay": true,
+      "added_at": "2026-12-25T10:02:57.308014"
+    },
+    {
+      "group": "虹コン",
       "date": "2026-09-17",
       "start": "2026-09-17",
       "title": "[虹コン] 魔法少女育成計画 The Stage",
-      "venue": "詳細を確認",
+      "venue": "あうるすぽっと（東京・池袋）",
       "time": "",
       "url": "https://2zicon.tokyo/information/mahoiku/",
       "allDay": true,
@@ -527,6 +538,17 @@
       "url": "https://2zicon.tokyo/information/newyearrif2027/",
       "allDay": true,
       "added_at": "2026-12-17T09:28:16.160648"
+    },
+    {
+      "group": "虹コン",
+      "date": "2026-12-25",
+      "start": "2026-12-25",
+      "title": "[虹コン] ミクチャ『@JAM THE WORLD』（川端）",
+      "venue": "詳細を確認",
+      "time": "",
+      "url": "https://2zicon.tokyo/information/mixch-17/",
+      "allDay": true,
+      "added_at": "2026-12-25T10:02:57.308014"
     },
     {
       "group": "虹コン",
@@ -622,7 +644,7 @@
       "start": "2026-11-20",
       "title": "[虹コン] BABY,THE STARS SHINE BRIGHT ALICE and the PIRATES BRAND-NEW COLLECTION in TOKYO",
       "venue": "渋谷ヒカリエ ホールA",
-      "time": "2026年2月7日(日)",
+      "time": "2027年2月7日(日)",
       "url": "https://2zicon.tokyo/information/baby_the_stars_2027/",
       "allDay": true,
       "added_at": "2026-12-17T09:28:16.160648"
