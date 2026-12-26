@@ -165,6 +165,13 @@ LOCATION:Kanadevia Hall
 DESCRIPTION:会場: Kanadevia Hall\n時間: 2026/12/28 (月)\n詳細URL: https://2zicon.tokyo/information/1228_spark/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[虹コン] ミクチャ『@JAM THE WORLD』（川端）
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+LOCATION:詳細を確認
+DESCRIPTION:会場: 詳細を確認\n詳細URL: https://2zicon.tokyo/information/mixch15/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[虹コン] 渋谷クロスFM『虹コンのコレってラジオだったよね？』（石浜・尾林・青山　ゲスト的場、一宮、川端）
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
@@ -214,7 +221,7 @@ LOCATION:GRANDMIRAGE evoL〒810-0021福岡県福岡市中央区今泉1丁目17-1
 DESCRIPTION:会場: GRANDMIRAGE evoL〒810-0021福岡県福岡市中央区今泉1丁目17-16 プロスペリタ今泉Ⅳ 3・4階https//maps.app.goo.gl/4fkFH95XViAQBKw87\n時間: 2027/1/15（金）開場1830／開演1900\n詳細URL: https://2zicon.tokyo/information/meku_musubi/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[虹コン] 第3回モルックアジア大会in愛媛今治 虹のコンスタドール大会アンバサダー就任決定＆出演決定
+SUMMARY:[虹コン] 第3回モルックアジア大会in愛媛今治 虹のコンキスタドール大会アンバサダー就任決定＆出演決定
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 LOCATION:今治市営スポーツパーク愛媛県今治市高橋ふれあいの丘１−２
