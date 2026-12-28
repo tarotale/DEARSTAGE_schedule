@@ -305,27 +305,6 @@ LOCATION:ライトキューブ宇都宮 中ホール
 DESCRIPTION:会場: ライトキューブ宇都宮 中ホール\n時間: 2027年3月27日(土)・28日(日)※虹のコンキスタドールの出演は28日(日)となります。\n詳細URL: https://2zicon.tokyo/information/berry-idol-festival/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[虹コン] 虹のコンキスタドール Spring Tour 2027「タイトル未定」＠神奈川・SUPERNOVA KAWASAKI
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-LOCATION:詳細を確認
-DESCRIPTION:会場: 詳細を確認\n時間: 4/9(金)神奈川・SUPERNOVA KAWASAKIOpen 1800 / Start 1900\n詳細URL: https://2zicon.tokyo/information/spring2027_kawasaki/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 虹のコンキスタドール Spring Tour 2027「タイトル未定」＠名古屋・THE BOTTOM LINE
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-LOCATION:詳細を確認
-DESCRIPTION:会場: 詳細を確認\n時間: 4/10(土)名古屋・THE BOTTOM LINE1部公演 Open 1300 / Start 14002部公演 Open 1700 / Start 1800\n詳細URL: https://2zicon.tokyo/information/spring2027_nagoya/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[虹コン] 虹のコンキスタドール Spring Tour 2027「タイトル未定」＠新潟・NEXS
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-LOCATION:詳細を確認
-DESCRIPTION:会場: 詳細を確認\n時間: 4/18(日)新潟・NEXS1部公演 Open 1400 / Start 14302部公演 Open 1730 / Start 1800\n詳細URL: https://2zicon.tokyo/information/spring2027_niigata/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[虹コン] 虹のコンキスタドール Spring Tour 2027「タイトル未定」＠東京・Zepp DiverCity(TOKYO)
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
