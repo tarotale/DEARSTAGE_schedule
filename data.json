@@ -676,28 +676,6 @@
     },
     {
       "group": "虹コン",
-      "date": "2026-12-21",
-      "start": "2026-12-21",
-      "title": "[虹コン] 絶対アイドル宣言〜10年目もまゆに恋できるよね？〜",
-      "venue": "代官山UNIT〒150-0021東京都渋谷区恵比寿西１丁目３４−１７ ZaHOUSEhttps//www.unit-tokyo.com/access/",
-      "time": "2027/2/4(木)1730開場 / 1815開演",
-      "url": "https://2zicon.tokyo/information/mayu10th/",
-      "allDay": true,
-      "added_at": "2026-12-21T22:31:22.647739"
-    },
-    {
-      "group": "虹コン",
-      "date": "2026-11-20",
-      "start": "2026-11-20",
-      "title": "[虹コン] BABY,THE STARS SHINE BRIGHT ALICE and the PIRATES BRAND-NEW COLLECTION in TOKYO",
-      "venue": "渋谷ヒカリエ ホールA",
-      "time": "2027年2月7日(日)",
-      "url": "https://2zicon.tokyo/information/baby_the_stars_2027/",
-      "allDay": true,
-      "added_at": "2026-12-17T09:28:16.160648"
-    },
-    {
-      "group": "虹コン",
       "date": "2026-12-23",
       "start": "2026-12-23",
       "title": "[虹コン] 第56回 日本農業賞 食と農エールコンサート",
@@ -761,6 +739,39 @@
       "url": "https://2zicon.tokyo/information/berry-idol-festival/",
       "allDay": true,
       "added_at": "2026-12-13T09:11:57.037523"
+    },
+    {
+      "group": "虹コン",
+      "date": "2026-12-22",
+      "start": "2026-12-22",
+      "title": "[虹コン] 虹のコンキスタドール Spring Tour 2027「タイトル未定」＠神奈川・SUPERNOVA KAWASAKI",
+      "venue": "詳細を確認",
+      "time": "4/9(金)神奈川・SUPERNOVA KAWASAKIOpen 1800 / Start 1900",
+      "url": "https://2zicon.tokyo/information/spring2027_kawasaki/",
+      "allDay": true,
+      "added_at": "2026-12-29T00:14:01.675865"
+    },
+    {
+      "group": "虹コン",
+      "date": "2026-12-22",
+      "start": "2026-12-22",
+      "title": "[虹コン] 虹のコンキスタドール Spring Tour 2027「タイトル未定」＠名古屋・THE BOTTOM LINE",
+      "venue": "詳細を確認",
+      "time": "4/10(土)名古屋・THE BOTTOM LINE1部公演 Open 1300 / Start 14002部公演 Open 1700 / Start 1800",
+      "url": "https://2zicon.tokyo/information/spring2027_nagoya/",
+      "allDay": true,
+      "added_at": "2026-12-29T00:14:01.675865"
+    },
+    {
+      "group": "虹コン",
+      "date": "2026-12-22",
+      "start": "2026-12-22",
+      "title": "[虹コン] 虹のコンキスタドール Spring Tour 2027「タイトル未定」＠新潟・NEXS",
+      "venue": "詳細を確認",
+      "time": "4/18(日)新潟・NEXS1部公演 Open 1400 / Start 14302部公演 Open 1730 / Start 1800",
+      "url": "https://2zicon.tokyo/information/spring2027_niigata/",
+      "allDay": true,
+      "added_at": "2026-12-29T00:14:01.675865"
     },
     {
       "group": "虹コン",
@@ -920,6 +931,15 @@
       "time": "OPEN 14:00 / START 15:00",
       "allDay": true,
       "added_at": "2026-12-10T09:20:02.677931"
+    },
+    {
+      "title": "[さよステ] 萌波あかり 1on1トーク",
+      "start": "2026-12-30",
+      "url": "https://sayostay.dspm.jp/schedules/137313?r=tquuk1",
+      "venue": "詳細を確認",
+      "time": "2026/12/30(Wed) 20:00 - 22:00",
+      "allDay": true,
+      "added_at": "2026-12-29T00:14:01.675865"
     },
     {
       "title": "[さよステ] 『フリーウェイSTAYTUNED』リリースイベント＠HMV&BOOKS SHIBUYA",
@@ -1190,15 +1210,6 @@
       "time": "",
       "allDay": true,
       "added_at": "2026-12-27T19:36:13.894787"
-    },
-    {
-      "title": "[meme] 2027/2/27(土)「MIX TOKYO DJ PARTY \"NEO”」出演決定！",
-      "start": "2027-02-27",
-      "url": "https://www.memetokyo.com/contents/1099568",
-      "venue": "新宿歌舞伎町タワー3F namco TOKYO/ZEROTOKYO",
-      "time": "OPEN 18:00/ START 19:00",
-      "allDay": true,
-      "added_at": "2026-12-10T09:20:02.677931"
     }
   ]
 }
