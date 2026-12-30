@@ -95,6 +95,13 @@ LOCATION:Veats Shibuya
 DESCRIPTION:会場: Veats Shibuya\n時間: 開場14:00 / 開演14:30\n詳細URL: https://chumtoto.jp/event/2654/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[ChumToto] 【イベント開催】柏葉れんソロイベント『2027年も頑張るぞ回♪』＠秋葉原ディアステージ
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+LOCATION:秋葉原ディアステージ (〒101-0021 東京都千代田区外神田3-10-9 DEMPAビル)
+DESCRIPTION:会場: 秋葉原ディアステージ (〒101-0021 東京都千代田区外神田3-10-9 DEMPAビル)\n時間: OPEN 18:00 CLOSE 22:00\n詳細URL: https://chumtoto.jp/event/2685/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[ChumToto] 【ライブ開催】ChumToto 全国フリーライブツアー2027「地球をもっと楽しくする方法 -プロローグ-」@汐留シオサイト
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
